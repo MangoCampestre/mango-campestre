@@ -1,0 +1,19 @@
+{
+  "name": "mango-campestre-restaurante",
+  "version": "1.0.0",
+  "description": "Sistema Web Integral de Gestión, Restaurante, Tabletas y Punto de Venta para Mango Campestre",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "pos",
+    "restaurante",
+    "punto-de-venta",
+    "nicaragua",
+    "kds",
+    "tabletas"
+  ],
+  "author": "Mango Campestre",
+  "license": "ISC"
+}
